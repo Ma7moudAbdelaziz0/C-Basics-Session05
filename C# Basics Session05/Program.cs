@@ -11,8 +11,13 @@
             #endregion
 
             #region Q02
+            //Book book = new Book();
+            //Console.WriteLine(book.copiesInStock); //ok: because copiesInStock is internal (visable in class Program)
+            #endregion
+
+            #region Q03
             Book book = new Book();
-            Console.WriteLine(book.copiesInStock); //ok: because copiesInStock is internal (visable in class Program)
+            Console.WriteLine(book.Title); //ok: because Title is public (visable in class Program)
             #endregion
         }
     }
