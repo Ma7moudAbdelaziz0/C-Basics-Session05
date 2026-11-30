@@ -1,4 +1,6 @@
-﻿namespace C__Basics_Session05
+﻿using Microsoft.VisualBasic;
+
+namespace C__Basics_Session05
 {
     internal class Program
     {
@@ -46,11 +48,25 @@
             #endregion
 
             #region Q08
-           
-            string genreText = "Science";
-            Genre genreValue = (Genre)Enum.Parse(typeof(Genre), genreText);
-            Console.WriteLine(genreValue); // Science
-            Console.WriteLine(genreValue.GetType()); // C__Basics_Session05.Genre
+
+            //string genreText = "Science";
+            //Genre genreValue = (Genre)Enum.Parse(typeof(Genre), genreText);
+            //Console.WriteLine(genreValue); // Science
+            //Console.WriteLine(genreValue.GetType()); // C__Basics_Session05.Genre
+
+            #endregion
+
+            #region Q09
+            
+            string genreText = "Mystery";
+            if (Enum.TryParse<Genre>(genreText, out Genre genre))
+            {
+                Console.WriteLine(genre);
+            }
+            else
+            {
+                Console.WriteLine("Unknown genre");
+            }
 
             #endregion
         }
