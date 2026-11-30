@@ -21,9 +21,18 @@
             #endregion
 
             #region Q04
-            Book book = new Book();
-            Console.WriteLine(book.BookGenre); //Science 
+            //Book book = new Book();
+            //Console.WriteLine(book.BookGenre); //Science 
 
+            #endregion
+
+            #region Q05
+          
+            Book book = new Book();
+           foreach(Genre genre in Enum.GetValues(typeof(Genre)))
+            {
+                Console.WriteLine($"{genre} : {(int)genre}");
+            }
             #endregion
         }
     }
