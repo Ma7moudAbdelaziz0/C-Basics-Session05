@@ -36,8 +36,13 @@
             #endregion
 
             #region Q06
-            int genreNumber = 1;
-            Console.WriteLine((Genre)genreNumber);  // NonFication        
+            //int genreNumber = 1;
+            //Console.WriteLine((Genre)genreNumber);  // NonFication        
+            #endregion
+
+            #region Q07
+            Genre genre = Genre.Fiction;
+            Console.WriteLine(genre.ToString()); // Fiction
             #endregion
         }
     }
