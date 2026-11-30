@@ -16,8 +16,14 @@
             #endregion
 
             #region Q03
+            //Book book = new Book();
+            //Console.WriteLine(book.Title); //ok: because Title is public (visable in class Program)
+            #endregion
+
+            #region Q04
             Book book = new Book();
-            Console.WriteLine(book.Title); //ok: because Title is public (visable in class Program)
+            Console.WriteLine(book.BookGenre); //Science 
+
             #endregion
         }
     }
