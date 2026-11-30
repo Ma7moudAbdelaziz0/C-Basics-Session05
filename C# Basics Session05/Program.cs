@@ -27,12 +27,17 @@
             #endregion
 
             #region Q05
-          
-            Book book = new Book();
-           foreach(Genre genre in Enum.GetValues(typeof(Genre)))
-            {
-                Console.WriteLine($"{genre} : {(int)genre}");
-            }
+
+            // Book book = new Book();
+            //foreach(Genre genre in Enum.GetValues(typeof(Genre)))
+            // {
+            //     Console.WriteLine($"{genre} : {(int)genre}");
+            // }
+            #endregion
+
+            #region Q06
+            int genreNumber = 1;
+            Console.WriteLine((Genre)genreNumber);  // NonFication        
             #endregion
         }
     }
