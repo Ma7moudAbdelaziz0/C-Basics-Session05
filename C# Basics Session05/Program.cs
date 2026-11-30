@@ -41,8 +41,17 @@
             #endregion
 
             #region Q07
-            Genre genre = Genre.Fiction;
-            Console.WriteLine(genre.ToString()); // Fiction
+            //Genre genre = Genre.Fiction;
+            //Console.WriteLine(genre.ToString()); // Fiction
+            #endregion
+
+            #region Q08
+           
+            string genreText = "Science";
+            Genre genreValue = (Genre)Enum.Parse(typeof(Genre), genreText);
+            Console.WriteLine(genreValue); // Science
+            Console.WriteLine(genreValue.GetType()); // C__Basics_Session05.Genre
+
             #endregion
         }
     }
