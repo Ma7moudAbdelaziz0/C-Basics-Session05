@@ -5,9 +5,14 @@
         static void Main(string[] args)
         {
             #region Q01
-            Book book = new Book();
-            Console.WriteLine(book.password);//error: because password is private (invisable in class Program)
+            //Book book = new Book();
+            //Console.WriteLine(book.password);//error: because password is private (invisable in class Program)
 
+            #endregion
+
+            #region Q02
+            Book book = new Book();
+            Console.WriteLine(book.copiesInStock); //ok: because copiesInStock is internal (visable in class Program)
             #endregion
         }
     }
