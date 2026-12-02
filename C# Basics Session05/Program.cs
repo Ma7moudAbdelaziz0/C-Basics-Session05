@@ -57,16 +57,66 @@ namespace C__Basics_Session05
             #endregion
 
             #region Q09
-            
-            string genreText = "Mystery";
-            if (Enum.TryParse<Genre>(genreText, out Genre genre))
+
+            //string genreText = "Mystery";
+            //if (Enum.TryParse<Genre>(genreText, out Genre genre))
+            //{
+            //    Console.WriteLine(genre);
+            //}
+            //else
+            //{
+            //    Console.WriteLine("Unknown genre");
+            //}
+
+            #endregion
+
+            #region Session Task
+            Member member = new Member();
+            bool isParsed;
+            do
             {
-                Console.WriteLine(genre);
+                Console.Write("Enter Id: ");
+                isParsed = int.TryParse(Console.ReadLine(),out member.Id);
             }
-            else
+            while (!isParsed);
+          
+            Console.WriteLine("-----------------------------------");
+
+            Console.Write("Enter Name: ");
+            member.Name = Console.ReadLine();
+
+            Console.WriteLine("-----------------------------------");
+            do
             {
-                Console.WriteLine("Unknown genre");
+                Console.Write("Enter Age: ");
+                isParsed = int.TryParse(Console.ReadLine(), out member.age);
             }
+            while (!isParsed);
+            Console.WriteLine("-----------------------------------");
+            do
+            {
+                Console.WriteLine("Choose Gender: \n1. Male\n2. Female");
+                Console.Write("Choice: ");
+                isParsed = Enum.TryParse<Gender>(Console.ReadLine(), out member.Gender);
+
+            }
+            while (!isParsed||!Enum.IsDefined<Gender>(member.Gender));
+
+            Console.WriteLine("-----------------------------------");
+            do
+            {
+                Console.WriteLine("Choose Membership Type: \n1. Standard\n2. Premium");
+                Console.Write("Choice: ");
+                isParsed = Enum.TryParse<Membership>(Console.ReadLine(), out member.membershipType);
+
+            }
+            while (!isParsed || !Enum.IsDefined<Membership>(member.membershipType));
+            Console.WriteLine("-----------------------------------");
+
+            Console.Clear();
+            Console.WriteLine("====== Member Data ======");
+
+            Console.WriteLine($"Id: {member.Id}\nName: {member.Name}\nAge: {member.age}\nGender: {member.Gender}\nMembership: {member.membershipType}"); 
 
             #endregion
         }
